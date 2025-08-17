@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Navigation */
+nav {
+  background: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover, nav a.active {
+  color: yellow;
+}
+
+/* Container */
+.container {
+  margin-top: 40px;
+  background: rgba(0,0,0,0.8);
+  padding: 25px;
+  border-radius: 12px;
+  color: white;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+h1 {
+  color: gold;
+}
+
+.subtitle {
+  color: #87CEFA;
+}
+
+.options {
+  margin: 15px 0;
+  text-align: left;
+}
+
+button {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
+button:hover {
+  opacity: 0.9;
+}
+
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  text-align: center;
+}
+
+.highlight {
+  color: gold;
+}
